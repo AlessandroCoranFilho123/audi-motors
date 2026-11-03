@@ -1,27 +1,76 @@
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
+  initMobileMenu();
+  initBuyButtons();
+  initContactForm();
+});
+
+/* ── Menu de navegação mobile ─────────────────────────────────── */
+function initMobileMenu() {
+  const toggle = document.querySelector(".nav-toggle");
+  const menu = document.getElementById("menu-principal");
+
+  if (!toggle || !menu) return;
+
+  toggle.addEventListener("click", () => {
+    const aberto = menu.classList.toggle("aberto");
+    toggle.setAttribute("aria-expanded", String(aberto));
+    toggle.setAttribute("aria-label", aberto ? "Fechar menu de navegação" : "Abrir menu de navegação");
+  });
+
+  // Fecha o menu após escolher uma seção
+  menu.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      menu.classList.remove("aberto");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
+/* ── Botões "Tenho Interesse" ─────────────────────────────────── */
+function initBuyButtons() {
   const botoes = document.querySelectorAll(".btn-buy");
+  const TEMPO_FEEDBACK = 3000;
 
   botoes.forEach((botao) => {
-    botao.addEventListener("click", function () {
-      const mensagem = this.nextElementSibling;
+    botao.addEventListener("click", () => {
+      const mensagem = botao.nextElementSibling;
 
-      const textoOriginal = this.textContent;
-      this.textContent = "Interesse Registrado!";
-      this.style.backgroundColor = "#28a745";
-      this.style.color = "white";
-      this.style.borderColor = "#28a745";
+      // Evita acumular temporizadores em cliques repetidos
+      clearTimeout(botao._timeout);
 
-      mensagem.style.opacity = "1";
-      mensagem.style.transform = "translateY(0)";
+      botao.classList.add("enviado");
+      botao.textContent = "Interesse Registrado!";
+      mensagem.classList.add("visivel");
 
-      setTimeout(() => {
-        mensagem.style.opacity = "0";
-        mensagem.style.transform = "translateY(10px)";
-        this.textContent = textoOriginal;
-        this.style.backgroundColor = "transparent";
-        this.style.color = "black";
-        this.style.borderColor = "black";
-      }, 3000);
+      botao._timeout = setTimeout(() => {
+        botao.classList.remove("enviado");
+        botao.textContent = "Tenho Interesse";
+        mensagem.classList.remove("visivel");
+      }, TEMPO_FEEDBACK);
     });
   });
-});
+}
+
+/* ── Formulário de contato ────────────────────────────────────── */
+function initContactForm() {
+  const form = document.getElementById("form-contato");
+  const feedback = form?.querySelector(".form-feedback");
+
+  if (!form || !feedback) return;
+
+  form.addEventListener("submit", (event) => {
+    // Site demonstrativo: o envio é simulado no próprio navegador
+    event.preventDefault();
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    feedback.classList.add("visivel");
+    form.reset();
+
+    clearTimeout(form._timeout);
+    form._timeout = setTimeout(() => feedback.classList.remove("visivel"), 4000);
+  });
+}

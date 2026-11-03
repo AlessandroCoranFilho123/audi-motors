@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Audi Motors: concessionária fictícia de veículos Audi. Explore os modelos, especificações técnicas e entre em contato.">
   <title>Audi Motors | Inovação e Performance</title>
   <link rel="stylesheet" href="/css/style.css">
   <link rel="icon" type="image/x-icon" href="/imagens/favicon.ico">
@@ -16,8 +18,17 @@
   <header class="navbar">
     <div class="container">
       <div class="logo">AUDI<span>MOTORS</span></div>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false"
+        aria-controls="menu-principal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
       <nav>
-        <ul class="nav-links">
+        <ul class="nav-links" id="menu-principal">
           <li><a href="#inicio">Início</a></li>
           <li><a href="#modelos">Modelos</a></li>
           <li><a href="#sobre">Sobre</a></li>
@@ -41,7 +52,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi Q5 - 45 TFSI.webp" alt="Audi Q5">
+          <img loading="lazy" decoding="async" src="/imagens/Audi Q5 - 45 TFSI.webp" alt="Audi Q5">
         </div>
         <div class="modelo-info">
           <h3>Audi Q5 - 45 TFSI</h3>
@@ -60,7 +71,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi Q7 - 55 TFSI.webp" alt="Audi Q7">
+          <img loading="lazy" decoding="async" src="/imagens/Audi Q7 - 55 TFSI.webp" alt="Audi Q7">
         </div>
         <div class="modelo-info">
           <h3>Audi Q7 - 55 TFSI</h3>
@@ -79,7 +90,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi RS6 Avant.webp" alt="Audi RS6">
+          <img loading="lazy" decoding="async" src="/imagens/Audi RS6 Avant.webp" alt="Audi RS6">
         </div>
         <div class="modelo-info">
           <h3>Audi RS6 Avant</h3>
@@ -98,7 +109,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi A4 Avant S Line.webp" alt="Audi A4">
+          <img loading="lazy" decoding="async" src="/imagens/Audi A4 Avant S Line.webp" alt="Audi A4">
         </div>
         <div class="modelo-info">
           <h3>Audi A4 Avant S Line</h3>
@@ -117,7 +128,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi R8 V10 Performance Quattro.webp" alt="Audi R8">
+          <img loading="lazy" decoding="async" src="/imagens/Audi R8 V10 Performance Quattro.webp" alt="Audi R8">
         </div>
         <div class="modelo-info">
           <h3>Audi R8 V10 Performance</h3>
@@ -136,7 +147,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi A3 Sedan 35 TFSI.webp" alt="Audi A3">
+          <img loading="lazy" decoding="async" src="/imagens/Audi A3 Sedan 35 TFSI.webp" alt="Audi A3">
         </div>
         <div class="modelo-info">
           <h3>Audi A3 Sedan 35 TFSI</h3>
@@ -155,7 +166,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi S3 Sportback 2.0 TFSI Quattro.avif" alt="Audi S3">
+          <img loading="lazy" decoding="async" src="/imagens/Audi S3 Sportback 2.0 TFSI Quattro.avif" alt="Audi S3">
         </div>
         <div class="modelo-info">
           <h3>Audi S3 Sportback</h3>
@@ -174,7 +185,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi A5 Coupé 45 TFSI Quattro.webp" alt="Audi A5">
+          <img loading="lazy" decoding="async" src="/imagens/Audi A5 Coupé 45 TFSI Quattro.webp" alt="Audi A5">
         </div>
         <div class="modelo-info">
           <h3>Audi A5 Coupé 45 TFSI</h3>
@@ -193,7 +204,7 @@
 
       <div class="modelo-card">
         <div class="modelo-img">
-          <img src="/imagens/Audi Q8 e-tron 55 Quattro.webp" alt="Audi Q8">
+          <img loading="lazy" decoding="async" src="/imagens/Audi Q8 e-tron 55 Quattro.webp" alt="Audi Q8">
         </div>
         <div class="modelo-info">
           <h3>Audi Q8 e-tron 55</h3>
@@ -232,23 +243,46 @@
       <div class="contato-info">
         <h2>Fale Conosco</h2>
         <p>Estamos prontos para agendar seu próximo test drive ou revisar seu Audi com especialistas.</p>
-        <div class="info-link">📞 (19) 9 4002-8922</div>
-        <div class="info-link">📧 audimotors@gmail.com</div>
-        <div class="info-link">📍 Rua Volkswagen, 123 - Carros Audi, São Paulo - SP, 12345-678, Brasil</div>
+        <div class="info-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>(19) 9 4002-8922</span>
+        </div>
+        <div class="info-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span>audimotors@gmail.com</span>
+        </div>
+        <div class="info-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span>Rua Volkswagen, 123 - Carros Audi, São Paulo - SP, 12345-678, Brasil</span>
+        </div>
       </div>
-      <form class="contato-form">
-
-        <input type="text" name="nome" placeholder="Seu Nome" required>
-        <input type="email" name="email" placeholder="Seu E-mail" autocomplete="email" required>
-        <textarea name="mensagem"placeholder="Como podemos ajudar?" rows="4"></textarea>
+      <form class="contato-form" id="form-contato">
+        <label class="sr-only" for="campo-nome">Seu nome</label>
+        <input type="text" id="campo-nome" name="nome" placeholder="Seu Nome" autocomplete="name" required>
+        <label class="sr-only" for="campo-email">Seu e-mail</label>
+        <input type="email" id="campo-email" name="email" placeholder="Seu E-mail" autocomplete="email" required>
+        <label class="sr-only" for="campo-mensagem">Sua mensagem</label>
+        <textarea id="campo-mensagem" name="mensagem" placeholder="Como podemos ajudar?" rows="4"></textarea>
 
         <button type="submit" class="btn-primary">Enviar Mensagem</button>
+        <p class="form-feedback" role="status">Mensagem enviada! Em breve entraremos em contato.</p>
       </form>
     </div>
   </section>
 
   <footer class="footer">
-    <p>&copy; 2026 Audi Motors - Por Alessandro Coran Filho</p>
+    <p>&copy; 2026 Audi Motors - Alessandro Coran Filho</p>
   </footer>
 
   <script src="/javascript/script.js"></script>
