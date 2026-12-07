@@ -1,4 +1,4 @@
-# 🚗 Audi Motors
+# Audi Motors
 
 **Site de uma concessionária fictícia da Audi** – Página de vitrine de modelos construída com HTML5, CSS3 e JavaScript puro, com foco em responsividade, hierarquia visual e experiência do usuário.
 
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
-## 🔗 Acessar o site
+## Acessar o site
 
 Hospedado gratuitamente na Vercel:
 
@@ -20,7 +20,7 @@ Hospedado gratuitamente na Vercel:
 
 </div>
 
-## 📸 Capturas de tela
+## Capturas de tela
 
 <div align="center">
   <img src="/imagens/captura_de_tela1.webp" alt="Visão do site em desktop: seção inicial" width="100%" />
@@ -28,7 +28,7 @@ Hospedado gratuitamente na Vercel:
   <img src="/imagens/captura_de_tela3.webp" alt="Visão do site em desktop: formulário de contato" width="100%" />
 </div>
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Catálogo de modelos** – 9 veículos com motorização, potência, torque, aceleração e tração
 - **Botão "Tenho interesse"** – feedback visual com confirmação temporária em cada card
@@ -36,13 +36,13 @@ Hospedado gratuitamente na Vercel:
 - **Menu responsivo** – navegação vira um menu suspenso em telas pequenas
 - **Design responsivo** – adaptado para desktop, tablet e celulares
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML5
 - CSS3 (variáveis customizadas, Grid, Flexbox)
 - JavaScript (DOM, sem frameworks)
 
-## ▶️ Como executar localmente
+## Como executar localmente
 
 O site é estático e não depende de build. Basta abrir o `index.html` no navegador ou servir a pasta raiz do projeto (recomendado, pois os caminhos são absolutos):
 
@@ -52,7 +52,7 @@ python -m http.server 8080
 # depois acesse http://localhost:8080
 ```
 
-## ℹ️ Informações adicionais
+## Informações adicionais
 
 - Projeto **fictício**, criado para fins de estudo e portfólio: contatos, endereço e estatísticas não correspondem a uma empresa real.
 - O formulário não envia dados a nenhum servidor; a confirmação é apenas visual.
