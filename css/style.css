@@ -247,23 +247,10 @@ body {
   padding: 6.25rem 0; /* 100px */
 }
 
-.sobre-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem; /* 48px */
-  align-items: center;
-}
-
-.stat-item {
-  margin-bottom: 1.25rem; /* 20px */
-  border-left: 0.1875rem solid var(--accent); /* 3px */
-  padding-left: 2rem;
-}
-
-.stat-item b {
-  display: block;
-  font-size: 2rem; /* 32px */
-  font-family: 'Oxanium';
+.sobre-texto {
+  max-width: 45rem; /* 720px */
+  margin: 0 auto;
+  text-align: center;
 }
 
 .contato-wrapper {
@@ -321,7 +308,6 @@ body {
 
 /* Responsividade */
 @media (max-width: 992px) {
-  .sobre-grid,
   .contato-wrapper {
     grid-template-columns: 1fr;
     gap: 2.5rem; /* 40px */
